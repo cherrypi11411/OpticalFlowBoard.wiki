@@ -13,3 +13,6 @@ We then experimented with translating SPI to I2C and created a prototype using t
 
 These products are open source designs so inspired by those designs, some of our students created a new design combining the two boards together into a unified product. We then investigated getting the boards manufactured and eventually got in contact with [Advanced Assembly](http://www.aapcb.com/). When we described our project to them and that this board was being designed and programmed by middle and high school age kids, they were excited to help us out and graciously provided feedback on our design as well as offering to manufacture an initial run of boards for prototyping for free to us.
 
+[[https://github.com/cherrypi11411/OpticalFlowBoard/blob/master/documentation/Layout.png|alt=Board Layout]]
+
+[[https://github.com/cherrypi11411/OpticalFlowBoard/blob/master/documentation/Schematic.png|alt=Schematic]]
